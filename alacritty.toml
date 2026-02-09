@@ -1,0 +1,16 @@
+[env]
+    TERM = "alacritty"
+
+[font]
+    normal = { family = "JetBrainsMonoNerdFont" }
+size = 12
+
+    [font.offset]
+        # Adjust vertical spacing with the `offset` table.
+        x = 0
+        y = 0
+        
+        # Adjust glyph position with the `glyph_offset` table.
+        [font.glyph_offset]
+        x = 0
+        y = 0
